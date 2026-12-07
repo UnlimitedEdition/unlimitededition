@@ -1,7 +1,7 @@
 # 👋 Milan Tošić — @UnlimitedEdition
 
-> **Full-stack developer** — production SaaS za srpsko tržište, web sajtovi i aplikacije po meri, **security & GDPR** alati.
-> _Full-stack developer — production SaaS for the Serbian market, custom websites and apps, security & GDPR tooling._
+> **Toške Programer** · Izrada sajtova i web aplikacija po meri, SaaS proizvodi i digitalni fajlovi za laser.
+> _Custom websites and web applications, SaaS products, and digital files for laser cutting and engraving._
 
 ![Location](https://img.shields.io/badge/📍-Srbija%20%2F%20Serbia-blue)
 ![Focus](https://img.shields.io/badge/focus-Full--stack%20·%20SaaS%20·%20Security-success)
@@ -26,11 +26,18 @@ sajtove i web aplikacije po meri za klijente, **Android aplikacije** (Kotlin, Je
 **security / GDPR** alate. Radim kroz ceo stack — od Postgres/RLS, edge funkcija i FastAPI backenda do
 PWA, React Native i višejezičnih, SEO spremnih sajtova. Otvoren za **freelance i saradnju**.
 
-📂 **16 projekata sa opisima, slikama i cenama:** [toske-programer.web.app/sr/projects](https://toske-programer.web.app/sr/projects)
+**[Portfolio radova](https://toske-programer.web.app/sr/projects)** · **[Usluge i upit za saradnju](https://toske-programer.web.app/sr/services)** · **[Fajlovi za laser](https://toske-programer.web.app/sr/laser-fajlovi)**
 
 ---
 
 ## ⭐ Featured / Izdvojeni projekti
+
+### Gradovi.rs
+
+**SR** — Poslovni imenik Srbije: pronađite firme po gradu i delatnosti ili predstavite svoj posao na sopstvenoj stranici.  
+**EN** — Serbian business directory: browse by city and industry or showcase your business with its own page.
+
+[Otvori Gradovi.rs / Visit Gradovi.rs](https://www.gradovi.rs)
 
 ### 🏪 Protokol Alert · u produkciji od 04/2026 · v1.2.0
 
