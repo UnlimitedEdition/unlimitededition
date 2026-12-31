@@ -7,7 +7,7 @@
 ![Focus](https://img.shields.io/badge/focus-Full--stack%20·%20SaaS%20·%20Security-success)
 ![Stack](https://img.shields.io/badge/stack-Next.js%20·%20Supabase%20·%20TypeScript-black)
 ![Available](https://img.shields.io/badge/freelance-open%20to%20work-brightgreen)
-[![Portfolio](https://img.shields.io/badge/portfolio-toske--programer.web.app-6366f1)](https://toske-programer.web.app)
+[![Portfolio](https://img.shields.io/badge/portfolio-toske.gradovi.rs-6366f1)](https://toske.gradovi.rs)
 [![YouTube](https://img.shields.io/badge/YouTube-@ToskeProgramer-red)](https://www.youtube.com/@ToskeProgramer)
 
 ---
@@ -26,7 +26,7 @@ sajtove i web aplikacije po meri za klijente, **Android aplikacije** (Kotlin, Je
 **security / GDPR** alate. Radim kroz ceo stack — od Postgres/RLS, edge funkcija i FastAPI backenda do
 PWA, React Native i višejezičnih, SEO spremnih sajtova. Otvoren za **freelance i saradnju**.
 
-**[Portfolio radova](https://toske-programer.web.app/sr/projects)** · **[Usluge i upit za saradnju](https://toske-programer.web.app/sr/services)** · **[Fajlovi za laser](https://toske-programer.web.app/sr/laser-fajlovi)**
+**[Portfolio radova](https://toske.gradovi.rs/sr/projects)** · **[Usluge i upit za saradnju](https://toske.gradovi.rs/sr/services)** · **[Fajlovi za laser](https://toske.gradovi.rs/sr/laser-fajlovi)**
 
 ---
 
@@ -38,6 +38,7 @@ PWA, React Native i višejezičnih, SEO spremnih sajtova. Otvoren za **freelance
 | **[Protokol Alert](https://protokolalert.rs)** | Praćenje rokova trajanja u maloprodaji: aplikacija za radnike sa skeniranjem, admin panel, izveštaji, Android. U produkciji od 04/2026.<br>_Product-expiry tracking for retail, in production since 04/2026._ | TypeScript · Next.js · Express · Supabase |
 | **[Gradovi.rs](https://www.gradovi.rs)** | Poslovni imenik Srbije sa stranicama firmi.<br>_Serbian business directory with a page for each company._ | TypeScript · React · Supabase |
 | **[Fakture Online](https://fakture-online.vercel.app)** · [kod](https://github.com/UnlimitedEdition/fakture-online) | Fakturisanje za paušalce i male firme: SEF, IPS QR, KPO knjiga.<br>_Invoicing for Serbian freelancers and small businesses._ | TypeScript · Next.js · Supabase |
+| **[QRCodeEazy](https://qrcodeeazy.gradovi.rs)** · u test fazi | Evidencija i održavanje voznog parka, mašina i opreme preko QR oznaka.<br>_Fleet, machinery and equipment tracking with QR codes. In testing._ | Web |
 | **[TerminiOnline](https://termini.gradovi.rs)** | Online zakazivanje za salone i ordinacije.<br>_Online booking for salons and clinics._ | TypeScript · Next.js · Supabase |
 | **[Security Scanner](https://security-skener.gradovi.rs/)** | Pasivni bezbednosni skener sajtova, više od 240 provera.<br>_Passive website security scanner with 240+ checks._ | Python · FastAPI |
 | **[Var Sistem](https://war-system-phi.vercel.app)** | Sledljivost zavarivanja, NDT i kontrola kvaliteta.<br>_Weld traceability, NDT and quality control._ | TypeScript · Next.js · Supabase |
@@ -56,8 +57,10 @@ PWA, React Native i višejezičnih, SEO spremnih sajtova. Otvoren za **freelance
 | Repo | Opis / Description |
 | --- | --- |
 | [WakeQueue](https://github.com/UnlimitedEdition/WakeQueue) | Rust CLI: koje otvorene stavke iz plana imaju nove commit-ove / _Find stale TODO items_ |
-| [QRCodeEazy](https://github.com/UnlimitedEdition/qrcodeeazy) | QR etikete za servisere, obrada u pregledaču / _QR labels for service technicians_ |
+| [QR etikete](https://github.com/UnlimitedEdition/qrcodeeazy) | Izrada QR etiketa za servisere, sve u pregledaču / _QR labels for service technicians_ |
 | [T](https://github.com/UnlimitedEdition/T) | Konfigurator za lasersko graviranje / _Laser engraving configurator_ |
+
+Doprinos / Contribution: [SiYuan](https://github.com/siyuan-note/siyuan) — jezički prevod spojen u projekat / _merged locale pull request_ ([#19470](https://github.com/siyuan-note/siyuan/pull/19470)).
 <!-- PROJECTS:END -->
 
 ---
@@ -90,6 +93,7 @@ _Programming in Serbian: JavaScript tips, lessons from scratch and security news
 ## 📬 Contact / Kontakt
 
 - ✉️ Email: **mtosic0450@gmail.com**
-- 🌐 Portfolio: [toske-programer.web.app](https://toske-programer.web.app)
+- 🌐 Portfolio: [toske.gradovi.rs](https://toske.gradovi.rs)
 - 📺 YouTube: [@ToskeProgramer](https://www.youtube.com/@ToskeProgramer)
+- 📸 Instagram: [@toske_programer](https://www.instagram.com/toske_programer)
 - 💬 GitHub **Issues / Discussions** for anything related to public repos
