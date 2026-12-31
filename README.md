@@ -51,10 +51,9 @@ skeniranjem i PIN prijavom, admin panel (prodavnice, dobavljači, PDF/Excel izve
 backend API sa automatskim proverama rokova i Android aplikacija. U produkciji prati ~3.300 proizvoda.
 `TypeScript · Next.js · Express · Supabase · Expo`
 
-### 🛡️ [security-scanner](https://github.com/UnlimitedEdition/security-scanner) · v4.2.0
+### 🛡️ security-scanner 🔒 · v4.2.0
 
 [![live](https://img.shields.io/badge/live-security--skener.gradovi.rs-2ea44f)](https://security-skener.gradovi.rs/)
-![license](https://img.shields.io/badge/license-MIT-blue)
 
 **EN** — Passive web security scanner: **240+ automated checks** (TLS, headers, DNS, GDPR, SEO, perf),
 no exploit payloads, safe to run against any site. Bilingual, free scan, PDF report on the Pro plan.
@@ -101,9 +100,8 @@ gradi zajedničku community bazu barkodova. FastAPI backend + Expo (React Native
 <!-- PROJECTS:START -->
 | Projekat | Opis | Status | Tech | ⭐ |
 | --- | --- | --- | --- | --- |
-| [apartmanijovca](https://github.com/UnlimitedEdition/apartmanijovca) | Sajt i sistem za rezervacije apartmana na Bovanskom jezeru — kalendar, admin panel, gostinski portal, 4 jezika, automatski mejlovi | 🟢 Live | TypeScript · Next.js · Supabase | 0 |
+| [apartmanijovca](https://apartmanijovca.rs) 🔒 | Sajt i sistem za rezervacije apartmana na Bovanskom jezeru — kalendar, admin panel, gostinski portal, 4 jezika, automatski mejlovi | 🟢 Live | TypeScript · Next.js · Supabase | 0 |
 | autoflow-login 🔒 | Lična web aplikacija za automatizaciju sa predefinisanim šablonima workflow-a bez potrebe za kodiranjem | 🟡 Održavanje | React · TypeScript · Supabase | 0 |
-| [Bovan](https://github.com/UnlimitedEdition/Bovan) | Starter template sa Astro, Tailwind i Netlify serverless mogućnostima za pokretanje modernog web sajta | 🟡 Održavanje | Astro · React · Tailwind | 0 |
 | de 🔒 | Vite/React/TypeScript sajt sa Supabase bazom i sr/en/de prevodima sadržaja | 🟡 Održavanje | Vite · React · Supabase | 0 |
 | digitalni-meni 🔒 | Digitalni QR meni za ugostiteljske objekte | 🟢 Aktivno | TypeScript · Next.js | 0 |
 | [Dm-mont](https://war-system-phi.vercel.app) 🔒 | Var Sistem — sledljivost zavarivanja, NDT, fabrikacija i kontrola kvaliteta (multi-tenant, web + mobilni za teren) | 🟢 Web gotov · mobilna u izradi | TypeScript · Next.js · Supabase · Expo | 0 |
@@ -118,7 +116,7 @@ gradi zajedničku community bazu barkodova. FastAPI backend + Expo (React Native
 | [meni](https://github.com/UnlimitedEdition/meni) | Statički digitalni QR meni za piceriju sa četiri teme, prikazom sastojaka/alergena i GDPR kolačić bannerom | 🟢 Aktivno | HTML · CSS · JavaScript | 1 |
 | molerski-sajt 🔒 | Demo one-page sajt za molersku firmu sa kalkulatorom cene po m² | 🔵 Demo | HTML · CSS · JavaScript | 0 |
 | natali-showcase-hub 🔒 | Multimedijalni portal sa podcast-ima, pričama i gastronomskim sadržajem sa admin panelom i newsletter sistemom | 🟡 Održavanje | React · Supabase · TypeScript | 1 |
-| [Natalia-Show-DE](https://github.com/UnlimitedEdition/Natalia-Show-DE) | Višejezička veb aplikacija za prezentovanje različitih emisija i sadržaja sa dinamičkim upravljanjem preko Supabase-a | 🟡 Održavanje | React · Vite · Supabase | 0 |
+| Natalia-Show-DE 🔒 | Višejezička veb aplikacija za prezentovanje različitih emisija i sadržaja sa dinamičkim upravljanjem preko Supabase-a | 🟡 Održavanje | React · Vite · Supabase | 0 |
 | next-store-vault 🔒 | E-commerce platforma sa admin panelom za upravljanje proizvodima, korisnicima i narudžbinama | 🟡 Održavanje | React · Vite · Supabase | 0 |
 | obsidian-vault 🔒 | Lični Obsidian vault — znanje, procedure i status projekata | 🟢 Aktivno | Markdown · Obsidian | 0 |
 | [open](https://unlimited-edition-apps.vercel.app) 🔒 | Unlimited Edition — 7 offline Android aplikacija (Kotlin, Compose) + ToolNest sa 14 online alata | 🟢 Live | Kotlin · Jetpack Compose · Python | 0 |
@@ -131,15 +129,14 @@ gradi zajedničku community bazu barkodova. FastAPI backend + Expo (React Native
 | [Prodaja-namestaja](https://sve-od-namestaja.vercel.app) 🔒 | Sve od nameštaja — oglasnik za nameštaj sa pretragom po dimenzijama i dogovorom prevoza | 🟡 Demo | TypeScript · Next.js · Supabase | 0 |
 | [Protokol-Alert](https://protokolalert.rs) 🔒 | Multi-tenant praćenje rokova trajanja za maloprodaju — worker PWA, admin, API, Android; u produkciji od 04/2026 | 🟢 Produkcija · v1.2.0 | TypeScript · Next.js · Express · Supabase | 1 |
 | [protokol-alert-landing](https://protokolalert.rs) 🔒 | Landing stranica za Protokol Alert | 🟢 Aktivno · v0.4.0 | TypeScript · Next.js | 1 |
-| [qrcodeeazy](https://github.com/UnlimitedEdition/qrcodeeazy) | Prazan repozitorijum — još bez koda i sadržaja | 🔵 Eksperiment | — | 0 |
-| [Qween](https://github.com/UnlimitedEdition/Qween) | Prazan repozitorijum bez opisa, koda ili konfiguracije — sadrži samo README sa naslovom projekta | 🔵 Eksperiment | — | 0 |
-| [represent](https://github.com/UnlimitedEdition/represent) | Statička prezentaciona stranica za lasersko graviranje i brendirane drvene proizvode (LaserWood Design) | 🔵 Eksperiment | HTML · CSS · JavaScript | 1 |
-| [security-scanner](https://github.com/UnlimitedEdition/security-scanner) | Pasivni web security skener — 240+ provera (TLS, headers, DNS, GDPR, SEO, perf), bez exploit payload-a | 🟢 Aktivno · v4.2.0 | Python · FastAPI | 4 |
+| [qrcodeeazy](https://github.com/UnlimitedEdition/qrcodeeazy) | Izrada QR etiketa za servisere i montere — serije, štampa na A4 ili PDF, SVG, sve se obrađuje u pregledaču | 🟢 Aktivno | HTML · CSS · JavaScript | 0 |
+| [security-scanner](https://security-skener.gradovi.rs/) 🔒 | Pasivni web security skener — 240+ provera (TLS, headers, DNS, GDPR, SEO, perf), bez exploit payload-a | 🟢 Aktivno · v4.2.0 | Python · FastAPI | 4 |
 | [svet-ljiljine-maste](https://svet-ljiljine-maste.vercel.app) 🔒 | Galerija ručno rađenih dekoracija sa albumima, naručivanjem preko WhatsApp-a/Instagrama i admin panelom | 🟢 Aktivno | Next.js · Tailwind CSS · Cloudinary | 0 |
 | [T](https://github.com/UnlimitedEdition/T) | Laser Wood konfigurator — live cena za gravirane table, privezke i 3D slova, PDF ponude | 🟢 Aktivno | React · Vite · Supabase | 1 |
 | [termini-online](https://termini.gradovi.rs) 🔒 | TerminiOnline — online zakazivanje za salone i ordinacije, podsetnici, pretplate (Basic / Pro) | 🟢 Live | TypeScript · Next.js · Supabase | 1 |
 | toske 🔒 | Sajt za prezentaciju dizajn-inženjerskog studija sa portfoliom i informacijama | 🟢 Aktivno | Next.js · React · Tailwind CSS | 1 |
 | [toske-programer](https://toske-programer.web.app) 🔒 | Portfolio sa AI asistentom (Gemini), admin panelom i 4 jezika | 🟢 Live | TypeScript · React · Vite · Supabase | 0 |
+| [WakeQueue](https://github.com/UnlimitedEdition/WakeQueue) | CLI alat koji pokazuje koje otvorene stavke iz plana u Markdown-u imaju nove commit-ove | 🟢 Aktivno | Rust | 0 |
 | [WoodenHome-sajt](https://woodenhome.rs) 🔒 | Prezentacioni sajt za drvene kuće — SEO, JSON-LD, WebP galerija | 🟢 Live | TypeScript · Next.js · Tailwind CSS | 0 |
 | [zoran-filip](https://zoran-filip-transport.vercel.app) 🔒 | Sajt za prevoz kiperom i građevinski materijal | 🟢 Live | HTML · CSS · JavaScript | 0 |
 <!-- PROJECTS:END -->
@@ -168,18 +165,6 @@ gradi zajedničku community bazu barkodova. FastAPI backend + Expo (React Native
 **[@ToskeProgramer](https://www.youtube.com/@ToskeProgramer)** — programiranje na srpskom: JavaScript saveti
 („Kod dana"), lekcije od nule, programerski rečnik i bezbednosne vesti za vlasnike sajtova.
 _Programming in Serbian: JavaScript tips, lessons from scratch and security news for site owners._
-
----
-
-## 📊 GitHub Stats
-
-<p>
-  <img height="165" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=UnlimitedEdition&show_icons=true&hide_border=true&include_all_commits=true" />
-  <img height="165" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=UnlimitedEdition&layout=compact&hide_border=true&langs_count=8" />
-</p>
-
-> ℹ️ Top-languages is byte-based (GitHub Linguist) — it over-counts HTML/CSS, so it does not reflect
-> where the actual engineering goes. See the **Tech Stack** above for the real picture.
 
 ---
 
